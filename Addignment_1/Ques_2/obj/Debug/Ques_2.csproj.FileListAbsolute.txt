@@ -1,0 +1,7 @@
+C:\Users\mukta\source\repos\Day2\Ques_2\bin\Debug\Ques_2.exe.config
+C:\Users\mukta\source\repos\Day2\Ques_2\bin\Debug\Ques_2.exe
+C:\Users\mukta\source\repos\Day2\Ques_2\bin\Debug\Ques_2.pdb
+C:\Users\mukta\source\repos\Day2\Ques_2\obj\Debug\Ques_2.csproj.AssemblyReference.cache
+C:\Users\mukta\source\repos\Day2\Ques_2\obj\Debug\Ques_2.csproj.CoreCompileInputs.cache
+C:\Users\mukta\source\repos\Day2\Ques_2\obj\Debug\Ques_2.exe
+C:\Users\mukta\source\repos\Day2\Ques_2\obj\Debug\Ques_2.pdb
